@@ -1,0 +1,36 @@
+{
+  "conference_id": "ieee_tran_10pt",
+  "template_source": "registry",
+  "schema_version": "1.0",
+  "document_class": "IEEEtran",
+  "document_class_options": ["10pt", "twocolumn", "conference"],
+  "max_pages": 8,
+  "max_pages_references_included": true,
+  "sections": [
+    {"name": "Abstract", "required": true, "order": 1, "max_words": 250, "heading_level": 1},
+    {"name": "Introduction", "required": true, "order": 2, "heading_level": 1},
+    {"name": "Related Work", "required": true, "order": 3, "heading_level": 1},
+    {"name": "Methodology", "required": true, "order": 4, "heading_level": 1},
+    {"name": "Results", "required": true, "order": 5, "heading_level": 1},
+    {"name": "Discussion", "required": true, "order": 6, "heading_level": 1},
+    {"name": "Conclusion", "required": true, "order": 7, "heading_level": 1},
+    {"name": "References", "required": true, "order": 8, "heading_level": 1}
+  ],
+  "layout": {
+    "columns": 2,
+    "margin_top_pt": 54.0,
+    "margin_bottom_pt": 54.0,
+    "margin_left_pt": 43.0,
+    "margin_right_pt": 43.0
+  },
+  "typography": {
+    "font_family": "Times New Roman",
+    "body_font_size_pt": 10.0
+  },
+  "bibliography": {
+    "style": "IEEE",
+    "package": null
+  },
+  "anonymous_submission": false,
+  "prohibitions": []
+}

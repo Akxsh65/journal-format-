@@ -1,0 +1,31 @@
+{
+  "conference_id": "neurips_2025",
+  "template_source": "registry",
+  "schema_version": "1.0",
+  "document_class": "article",
+  "document_class_options": ["final"],
+  "max_pages": 9,
+  "max_pages_references_included": true,
+  "sections": [
+    {"name": "Abstract", "required": true, "order": 1, "heading_level": 1},
+    {"name": "Introduction", "required": true, "order": 2, "heading_level": 1},
+    {"name": "Related Work", "required": false, "order": 3, "heading_level": 1},
+    {"name": "Method", "required": true, "order": 4, "heading_level": 1},
+    {"name": "Experiments", "required": true, "order": 5, "heading_level": 1},
+    {"name": "Conclusion", "required": true, "order": 6, "heading_level": 1},
+    {"name": "References", "required": true, "order": 7, "heading_level": 1}
+  ],
+  "layout": {
+    "columns": 2
+  },
+  "typography": {
+    "font_family": "Times New Roman",
+    "body_font_size_pt": 10.0
+  },
+  "bibliography": {
+    "style": "natbib",
+    "package": "natbib"
+  },
+  "anonymous_submission": true,
+  "prohibitions": ["No appendix beyond page 9 for main paper"]
+}

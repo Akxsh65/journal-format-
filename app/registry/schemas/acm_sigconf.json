@@ -1,0 +1,36 @@
+{
+  "conference_id": "acm_sigconf",
+  "template_source": "registry",
+  "schema_version": "1.0",
+  "document_class": "acmart",
+  "document_class_options": ["sigconf"],
+  "max_pages": 10,
+  "max_pages_references_included": true,
+  "sections": [
+    {"name": "Abstract", "required": true, "order": 1, "max_words": 150, "heading_level": 1},
+    {"name": "Introduction", "required": true, "order": 2, "heading_level": 1},
+    {"name": "Related Work", "required": false, "order": 3, "heading_level": 1},
+    {"name": "Method", "required": true, "order": 4, "heading_level": 1},
+    {"name": "Evaluation", "required": true, "order": 5, "heading_level": 1},
+    {"name": "Discussion", "required": false, "order": 6, "heading_level": 1},
+    {"name": "Conclusion", "required": true, "order": 7, "heading_level": 1},
+    {"name": "References", "required": true, "order": 8, "heading_level": 1}
+  ],
+  "layout": {
+    "columns": 2,
+    "margin_top_pt": 72.0,
+    "margin_bottom_pt": 72.0,
+    "margin_left_pt": 54.0,
+    "margin_right_pt": 54.0
+  },
+  "typography": {
+    "font_family": "Linux Libertine",
+    "body_font_size_pt": 9.0
+  },
+  "bibliography": {
+    "style": "ACM",
+    "package": "natbib"
+  },
+  "anonymous_submission": true,
+  "prohibitions": []
+}
